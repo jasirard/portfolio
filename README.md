@@ -12,15 +12,22 @@ For questions, contact jasirard@utica.edu<br>
 
 - GitHub Repository: https://github.com/jasirard/portfolio<br>
 - GitHub Profile: https://github.com/jasirard<br>
-- Tableau Evidence URL: [pending]<br>
+- Tableau Evidence URL: https://public.tableau.com/app/profile/jeffrey.sirard/viz/JSirard-Tableau-Portfolio/ObesityDashboard<br>
 - Tableau Profile: https://public.tableau.com/app/profile/jeffrey.sirard/vizzes<br>
 
 **File & Evidence Directory**:
 
-- _JSirard-M8-Tableau.twbx_: Tableau packaged workbook used for CDC dataset analysis and final presentation.
+- _JSirard-Tableau-Portfolio.twbx_: Tableau packaged workbook used for CDC dataset analysis and final presentation.
 - _PLACES_Local_Data.zip_: CDC "PLACES" dataset used for analysis and Tableau visualization.
 - _DSC 563 Module 8 Presentation.pptx_: PowerPoint presentation used for DSC 563 Module 8 VoiceThread.
-- _m8-image.png_: Screenshot.
+- _m8-dashboard.png_: Tableau dashboard serving as final portfolio.
+- _m8-original-funding-priority-map.png_: Original version of funding priority map.
+- _m8-original-prevalence-burden-scatter.png_: Original version of prevalence scatter plot.
+- _m8-original-regional-distribution.png_: Original version of regional distribution.
+- _m8-original-southeast-bar-chart.png_: Original version of southeast region bar chart.
+- _m8-revised-funding-priority-map.png_: Revised funding priority map used in dashboard.
+- _m8-revised-regional-distribution.png_: Revised regional distribution used in dashboard.
+- _m8-top10-uncertainty-plot.png_: Uncertainty plot used in dashboard.
 - _README.md_: This document!
 
 **Dataset Summary** (CDC PLACES 2023):
